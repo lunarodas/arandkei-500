@@ -25,11 +25,11 @@ To maintain strict eligibility as an independent corporate benchmark, the follow
 
 ## 3. Index Construction & Weighting Scheme
 
-* **Constituent Count:** The index maintains a fixed targeted count of **500 equities**.
-* **Weighting Methodology:** The Arandkei 500 is an **Equal-Weighted Index**. 
-  * At each quarterly rebalance, every constituent is assigned an equal base weighting of **0.20% ($1/500$)**.
-  * Between rebalances, individual constituent weights float organically based on price performance.
-* **Selection Process:** Selected from the non-S&P eligible universe (NYSE, NASDAQ, NYSE American) using the proprietary Arandkei evaluation framework.
+* **Constituent Count:** Each index variant maintains a fixed targeted count of **500 equities**.
+* Index Variants & Weighting Methodology:
+	 * Arandkei 500 Equal Weight (R&K500EW): At each quarterly rebalance, every constituent is assigned an equal base weighting of 0.20% (1/500). Between rebalances, weights float organically based on price performance.
+	 * Arandkei 500 Market Cap (R&K500MC): Constituent weights are determined using market-capitalization criteria governed by proprietary Arandkei sizing and adjustment rules, reset on each quarterly rebalance schedule.
+* **Selection Process:** Constituents are selected from the non-S&P eligible universe (NYSE, NASDAQ, NYSE American) using the proprietary Arandkei evaluation framework.
 
 ---
 
@@ -47,4 +47,4 @@ To ensure complete index integrity and maintain a strict non-S&P universe, the A
 3. **Effective Execution Date:** All quarterly weight adjustments, promotions out of the index, and new additions take effect at the **close of the last business day** of March, June, September, and December.
 
 ---
-*Arandkei 500 Index Methodology Document. All rights reserved.*
+*Arandkei 500 Index Methodology Document. Licensed under CC BY-NC-ND 4.0. All rights reserved. Arandkei is an independent index provider and is not affiliated with, endorsed by, or sponsored by S&P Dow Jones Indices LLC.*
