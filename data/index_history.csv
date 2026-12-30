@@ -4,6 +4,9 @@
 # Base Date:, September 1 - 2026, Base Value:, 1000.00,
 # Data Source:, Official, Arandkei 500, Calculation Engine,
 Date,Index_Level,Daily_Return,Cumulative_Return,Constituents
+2026-12-30,863.30,-1.37%,-13.67%,500
+2026-12-29,875.27,-0.54%,-12.47%,500
+2026-12-28,880.03,-0.64%,-12.00%,500
 2026-12-24,885.68,0.67%,-11.43%,500
 2026-12-23,879.80,0.78%,-12.02%,500
 2026-12-22,872.99,-1.10%,-12.70%,500
